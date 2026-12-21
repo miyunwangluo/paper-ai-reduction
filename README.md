@@ -39,6 +39,10 @@ php think run -H 127.0.0.1 -p 8092
 
 生产部署请将 Web document root 指向 `public/`。首次访问 `/install`，配置 MySQL 与 Admin；安装器只接受空数据库，不会覆盖已有表。
 
+## 关键词
+
+论文降AI、论文降AIGC、降AI工具、降AIGC工具、AI率降低、论文AIGC修改、AIGC文本修改、论文表达优化、论文修改辅助、AI文本润色、ThinkPHP 8 会员平台、论文降重、知网AIGC检测。
+
 ## QQ 交流群
 
 ![智检学术 QQ 交流群二维码](docs/qrcode_1797817518913.jpg)
